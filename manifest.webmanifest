@@ -1,0 +1,10 @@
+{
+  "name": "SkyClock 天气时钟",
+  "short_name": "SkyClock",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#10213a",
+  "theme_color": "#10213a",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}

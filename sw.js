@@ -1,0 +1,1 @@
+const CACHE='skyclock-v1';self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./icon.svg']))));self.addEventListener('fetch',e=>{if(e.request.url.includes('api.open-meteo.com'))return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))})
